@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oi Ian! 🎄</title>
+<style>
+  @keyframes shineBorder {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 400% 50%; }
+  }
+  @keyframes pulse {
+    0%,100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+  }
+  @keyframes twinkle {
+    0%,100% { opacity: 0.3; transform: translateY(0); }
+    50% { opacity: 1; transform: translateY(-5px); }
+  }
+  @keyframes floatUp {
+    0% { transform: translateY(10px); opacity: 0; }
+    20% { opacity: 1; }
+    100% { transform: translateY(-5px); opacity: 1; }
+  }
+  html, body { background-color:#05070f; }
+</style>
+</head>
+<body style="margin:0; padding:0; font-family:'Segoe UI', Roboto, Arial, sans-serif;">
+
+<!-- LAYER 1: Background JPEG (slow parallax, moved by script on scroll) -->
+<div id="bg" style="
+  position:fixed;
+  top:-25%; left:0; right:0; bottom:-25%;
+  background-image: url('bg.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  z-index:0;
+  pointer-events:none;
+  will-change: transform;
+"></div>
+
+<!-- LAYER 2: Silhouette Man (fixed, does not scroll) -->
+<div style="
+  position:fixed;
+  top:0; left:0; right:0; bottom:0;
+  background-image: url('layer-man.gif');
+  background-position: bottom left 15%;
+  background-repeat: no-repeat;
+  background-size: auto 70%;
+  z-index:1;
+  pointer-events:none;
+"></div>
+
+<!-- LAYER 3: Rain Animation (fixed, does not scroll) -->
+<div style="
+  position:fixed;
+  top:0; left:0; right:0; bottom:0;
+  background-image: url('layer-rain.gif');
+  background-size: 100% 100%;
+  background-repeat: repeat;
+  z-index:2;
+  pointer-events:none;
+  opacity:0.65;
+"></div>
+
+<!-- CONTENT (scrolls normally) -->
+<table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="position:relative; z-index:3; padding:30px 15px;">
+  <tr>
+    <td align="center" valign="top">
+
+      <!-- MAIN CARD -->
+      <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0" style="max-width:580px; border-radius:20px; background:linear-gradient(135deg, rgba(10,12,28,0.12), rgba(20,22,55,0.10)); border:1px solid rgba(120,119,255,0.25); box-shadow: 0 0 60px rgba(99, 102, 241, 0.18); overflow:hidden;">
+        <tr>
+          <td style="position:relative; padding:40px 28px;">
+
+            <!-- Glowing border effect -->
+            <div style="
+              position:absolute;
+              top:-2px; left:-2px; right:-2px; bottom:-2px;
+              background:linear-gradient(90deg, #4f46e5, #7c3aed, #ec4899, #7c3aed, #4f46e5);
+              background-size:400% 100%;
+              border-radius:22px;
+              z-index:-1;
+              opacity:0.6;
+              animation:shineBorder 5s linear infinite;
+            "></div>
+
+            <!-- Sparkles Row -->
+            <div align="center" style="margin-bottom:24px;">
+              <span style="font-size:22px; display:inline-block; animation:twinkle 2.2s ease-in-out infinite; margin:0 4px;">✨</span>
+              <span style="font-size:24px; display:inline-block; animation:twinkle 2.2s ease-in-out 0.6s infinite; margin:0 4px;">🌧️</span>
+              <span style="font-size:22px; display:inline-block; animation:twinkle 2.2s ease-in-out 1.1s infinite; margin:0 4px;">✨</span>
+            </div>
+
+            <!-- HEADING -->
+            <h1 style="
+              font-size:32px;
+              line-height:1.2;
+              text-align:center;
+              color:#e0e7ff;
+              margin:0 0 28px;
+              text-shadow:
+                0 1px 0 #c4b5fd,
+                0 2px 0 #a78bfa,
+                0 4px 10px rgba(139,92,246,0.4),
+                0 8px 20px rgba(79,70,229,0.25);
+              letter-spacing:1px;
+              font-weight:700;
+            ">
+              Oi Ian!
+              <span style="display:inline-block; animation:pulse 1.6s ease-in-out infinite;">📢👀</span>
+            </h1>
+
+            <!-- Message Body -->
+            <div style="font-size:17px; line-height:1.8; color:#e6e6fa; text-shadow:0 1px 3px rgba(0,0,0,0.8);">
+
+              <p style="margin:0 0 18px;">
+                You're being
+                <strong style="color:#c4b5fd; font-size:18px;">WAY too nice</strong> —
+                my spidey-senses are absolutely
+                <strong style="color:#f9a8d4; text-shadow:0 0 8px rgba(236,72,153,0.3);">SCREAMING</strong> 🕷️🚨🤪
+              </p>
+
+              <p style="margin:0 0 18px;">
+                And don't even try to deny it! Last week you were grumpier than a man who found a raisin in his chocolate bar —
+                <strong style="color:#ddd6fe;">FOR DAYS</strong>. Like I'd broken into your house, burgled your biscuit tin AND scarfed your
+                <strong style="color:#fde047; text-shadow:0 0 6px rgba(253,224,71,0.25);">LAST cookie</strong>
+                right while you were peacefully dreaming about them 😱🍪😤
+              </p>
+
+              <p style="margin:0 0 18px;">
+                I <em>sincerely</em> hope this sudden niceness is legit… nahhhh — I see right through you, you're just buttering me up for something aren't you?! 😉😜<br>
+                Kidding — I know you're a secret softie really ❤️
+              </p>
+
+              <p style="margin:0 0 28px; color:#bfdbfe;">
+                Happy nearly-Christmas you legend! 🎅🎄 We'll have a proper natter closer to the big day and get everything lined up.
+              </p>
+
+              <!-- Divider -->
+              <div style="height:1px; background:linear-gradient(90deg, transparent, rgba(139,92,246,0.4), transparent); margin:24px 0;"></div>
+
+              <p style="margin:0 0 16px; font-size:19px; text-align:center;">
+                <strong style="color:#ddd6fe; text-shadow:0 2px 4px rgba(0,0,0,0.8);">BUT — the important question:</strong> 🤔💣
+              </p>
+
+              <!-- Option Boxes -->
+              <div style="background:rgba(30,27,75,0.15); border-radius:14px; padding:18px 22px; margin:14px 0; border-left:4px solid #8b5cf6;">
+                <span style="font-size:18px; color:#93c5fd;">👉</span>
+                <strong style="color:#e0e7ff;">RIGHT NOW</strong> and watch his face drop today? 😈
+              </div>
+
+              <div style="background:rgba(30,27,75,0.15); border-radius:14px; padding:18px 22px; margin:14px 0; border-left:4px solid #ec4899;">
+                <span style="font-size:18px; color:#f9a8d4;">👉</span>
+                <strong style="color:#e0e7ff;">OR — be the ultimate Christmas villain</strong> and wrap it up with a bow so he gets the most heartbreakingly unforgettable "Merry Christmas" present ever? 🎁💀😂
+              </div>
+
+              <p style="margin-top:22px; font-style:italic; color:#cbd5f5; text-align:center;">
+                I'm honestly tempted to wait just for the drama… what d'you reckon?! 😜
+              </p>
+
+              <!-- Signoff -->
+              <div align="right" style="margin-top:36px; padding-top:20px; border-top:1px dashed rgba(120,119,255,0.15);">
+                <p style="margin:0; color:#a5b4fc; font-size:15px;">Cheers,</p>
+                <p style="margin:6px 0 0; font-size:18px; color:#e0e7ff; text-shadow:0 2px 6px rgba(79,70,229,0.5);">
+                  <strong>S. Ali</strong> — Mobile Engineer ⚡
+                </p>
+              </div>
+
+            </div>
+
+          </td>
+        </tr>
+      </table>
+      <!-- END MAIN CARD -->
+
+    </td>
+  </tr>
+</table>
+
+<!-- Fallback note for older clients -->
+<div style="display:none; color:#666; font-size:11px; text-align:center; padding:10px;">
+  If images don't load, you'll still see the full message above! 🎄
+</div>
+
+<script>
+  // Parallax: background JPEG moves at 15% of the scroll speed
+  (function () {
+    var bg = document.getElementById('bg');
+    var SPEED = 0.15;
+    var ticking = false;
+
+    function update() {
+      var maxShift = window.innerHeight * 0.25; // stays within the extended edges
+      var shift = Math.min(window.scrollY * SPEED, maxShift);
+      bg.style.transform = 'translate3d(0,' + (-shift) + 'px,0)';
+      ticking = false;
+    }
+
+    window.addEventListener('scroll', function () {
+      if (!ticking) {
+        window.requestAnimationFrame(update);
+        ticking = true;
+      }
+    }, { passive: true });
+
+    window.addEventListener('resize', update);
+    update();
+  })();
+</script>
+
+</body>
+</html>
